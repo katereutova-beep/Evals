@@ -1,0 +1,23 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  27%|##7       | 54/199 [00:00<00:00, 505.90it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 1327.30it/s]
+[1/20] t1 none 0.0 cos 0.97 judge 4 OK
+[4/20] t1 word 0.2 cos 0.61 judge 1 FAIL
+[2/20] t1 char 0.2 cos 0.95 judge 3 FAIL
+[3/20] t1 char 0.4 cos 0.98 judge 2 FAIL
+[6/20] t2 none 0.0 cos 0.99 judge 4 OK
+[7/20] t2 char 0.2 cos 0.91 judge 2 FAIL
+[8/20] t2 char 0.4 cos 0.71 judge 1 FAIL
+[5/20] t1 word 0.4 cos -0.16 judge 1 FAIL
+[11/20] t3 none 0.0 cos 0.89 judge 4 OK
+[12/20] t3 char 0.2 cos 0.82 judge 3 OK
+[9/20] t2 word 0.2 cos 0.69 judge 1 FAIL
+[10/20] t2 word 0.4 cos 0.63 judge 1 FAIL
+[16/20] t4 none 0.0 cos 0.98 judge 3 OK
+[15/20] t3 word 0.4 cos 0.00 judge 1 FAIL
+[13/20] t3 char 0.4 cos 0.78 judge 2 FAIL
+[14/20] t3 word 0.2 cos 0.50 judge 1 FAIL
+[17/20] t4 char 0.2 cos 0.90 judge 3 OK
+[18/20] t4 char 0.4 cos 0.90 judge 2 FAIL
+[19/20] t4 word 0.2 cos 0.46 judge 1 FAIL
+[20/20] t4 word 0.4 cos 0.36 judge 1 FAIL
+saved B.csv - runs/log-B.jsonl
+80 calls - 123k tokens in - 47.0k out - $0.22 - 2m01s
